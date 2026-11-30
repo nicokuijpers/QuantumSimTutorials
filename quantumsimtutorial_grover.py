@@ -133,7 +133,7 @@ How to continue?
 The code to create a Grover circuit is based on this notebook:
 https://github.com/nicokuijpers/QuantumSim/blob/main/QuantumSimGroverAlgorithm.ipynb
 
-Note that this code requires the full implementation of quantumsim:
+Note that to run the code in this nodebook the full implementation of QuantumSim is required:
 https://github.com/nicokuijpers/QuantumSim/blob/main/quantumsim.py
 
 This implementation of QuantumSim also requires a folder /assets/noise_parameters
@@ -169,9 +169,8 @@ a, b with a + b = S for given S. See:
 https://github.com/nicokuijpers/QuantumSim/blob/main/QuantumSimThreeQubitAdderGrover.ipynb
 
 Use the example code from the notebooks for inspiration:
-1. Download the full implementation of QuantumSim and the folder /assets/noise_parameters
-2. Adapt the code above such that it works with the full implementation of QuantumSim.
-3. Implement a 2 x 2 Sudoku solver and test it.
+1. Try other combinations of marked states.
+2. Implement a 2 x 2 Sudoku solver and test it.
 3. Implement a counter and test it.
 4. Implement a Grover oracle based on the Counter and test it.
 5. Implement a 3-qubit adder and test it.
